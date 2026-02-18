@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+<link rel="stylesheet" href="style.css">
+<script>
+window.onload = function(){
+document.getElementById("eventName").value = localStorage.getItem("selectedEvent");
+};
+function submitForm(){
+alert("Event Registration Successful!");
+window.location.href="events.html";
+}
+</script>
+</head>
+<body>
+
+<header class="main-header">
+<h1>University Event Coordination System</h1>
+</header>
+
+<form class="form" onsubmit="submitForm(); return false;">
+<h2>Event Registration Form</h2>
+
+<input type="text" placeholder="Full Name" required>
+<input type="text" placeholder="Register Number / Roll Number" required>
+<input type="text" placeholder="Department" required>
+<input type="text" placeholder="Year of Study" required>
+<input type="text" placeholder="Section" required>
+<input type="text" placeholder="Gender" required>
+<input type="email" placeholder="Email ID" required>
+<input type="text" placeholder="Phone Number" required>
+
+<input type="text" id="eventName" readonly>
+
+<input type="text" placeholder="Participation Type (Individual/Team)" required>
+<input type="text" placeholder="Team Name (if any)">
+<input type="text" placeholder="Team Members (if any)">
+<input type="text" placeholder="College Name" required>
+
+<label><input type="checkbox" required> I confirm that the above details are correct.</label>
+
+<button type="submit">Submit Registration</button>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function checkLogin(eventName){
+if(localStorage.getItem("loggedIn") !== "true"){
+alert("Please login first before registering for events.");
+window.location.href="login.html";
+} else {
+localStorage.setItem("selectedEvent", eventName);
+window.location.href="event_registration.html";
+}
+}
+</script>
+</head>
+<body>
+
+<header class="main-header">
+<h1>University Event Coordination System</h1>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="events.html">Events</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+</nav>
+</header>
+
+<h2 class="center">University Events</h2>
+
+<div class="events">
+
+<div class="card"><h3>Annual Tech Symposium</h3><button onclick="checkLogin('Annual Tech Symposium')">Register</button></div>
+<div class="card"><h3>National Level Hackathon</h3><button onclick="checkLogin('National Level Hackathon')">Register</button></div>
+<div class="card"><h3>Cultural Fest 2026</h3><button onclick="checkLogin('Cultural Fest 2026')">Register</button></div>
+<div class="card"><h3>Inter-College Debate</h3><button onclick="checkLogin('Inter-College Debate')">Register</button></div>
+<div class="card"><h3>Sports Championship</h3><button onclick="checkLogin('Sports Championship')">Register</button></div>
+<div class="card"><h3>Entrepreneurship Summit</h3><button onclick="checkLogin('Entrepreneurship Summit')">Register</button></div>
+<div class="card"><h3>AI & Data Science Workshop</h3><button onclick="checkLogin('AI & Data Science Workshop')">Register</button></div>
+<div class="card"><h3>Project Expo</h3><button onclick="checkLogin('Project Expo')">Register</button></div>
+<div class="card"><h3>Alumni Meet</h3><button onclick="checkLogin('Alumni Meet')">Register</button></div>
+<div class="card"><h3>Leadership Development Program</h3><button onclick="checkLogin('Leadership Development Program')">Register</button></div>
+<div class="card"><h3>Science Exhibition</h3><button onclick="checkLogin('Science Exhibition')">Register</button></div>
+<div class="card"><h3>Music & Arts Festival</h3><button onclick="checkLogin('Music & Arts Festival')">Register</button></div>
+
+</div>
+
+</body>
+</html>
